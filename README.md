@@ -32,6 +32,8 @@
 | 两个人物 | **实心 G1** = 策略实际控制的机器人；**半透明蓝色 G1** = 参考动作 |
 | 对应数据 | `dance_v7.npz`（50.3 秒，50 Hz，总转向 999°） |
 
+<a href="./ROBOT261947J_机器人舞蹈_视频.mp4"><img src="./docs/assets/dance_preview.gif" alt="提交视频动态预览：实心 G1 与半透明蓝色参考动作对照"></a>
+
 <video controls width="640" src="https://github.com/G1-RobotDance/A-team_SuperMimic-Repro-Sim2Real/raw/refs/heads/A-team-result/ROBOT261947J_%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%88%9E%E8%B9%88_%E8%A7%86%E9%A2%91.mp4"></video>
 
 [观看 / 下载视频 `ROBOT261947J_机器人舞蹈_视频.mp4`](./ROBOT261947J_机器人舞蹈_视频.mp4)（50.36 秒，含配乐）
