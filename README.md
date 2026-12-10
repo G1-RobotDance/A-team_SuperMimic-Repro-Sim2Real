@@ -234,5 +234,5 @@
 
 ## 资料来源
 
-- **框架（师姐基于 demo 仓库搭建，属本队工作）**：基于参考 demo 仓库基线 `e4e2b7a`，及其引用的 SuperMimic / NJU-SuperMimic、GVHMR、GMR、mjlab、MuJoCo / MuJoCo Warp、Unitree G1 模型等上游工作。对应技术文档参考文献 `[1]–[12]`。
+- **框架**：基于参考 demo 仓库基线 `e4e2b7a`，及其引用的 SuperMimic / NJU-SuperMimic、GVHMR、GMR、mjlab、MuJoCo / MuJoCo Warp、Unitree G1 模型等上游工作。对应技术文档参考文献 `[1]–[12]`。
 - **本队工作**：《G1 机器人舞蹈「偏移/偏转」问题 —— 代码改动与解决方案总结》与 50.36 秒验证视频，对应技术文献 `[13]`。本 README 中所有改动、实验、结果与遗留问题均出自此。
